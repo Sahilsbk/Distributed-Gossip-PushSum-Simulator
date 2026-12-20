@@ -1,0 +1,384 @@
+=== n=10 topology=full algorithm=gossip ===
+Nodes requested: 10
+Nodes actual: 10
+Topology: full
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 10
+Failed actors: 0
+Convergence time: 26 microseconds
+=== n=10 topology=full algorithm=push-sum ===
+Nodes requested: 10
+Nodes actual: 10
+Topology: full
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 10
+Failed actors: 0
+Convergence time: 1033 microseconds
+Expected average: 5.500000000000
+Maximum ratio error among completed actors: 1.42028611094e-11
+=== n=10 topology=line algorithm=gossip ===
+Nodes requested: 10
+Nodes actual: 10
+Topology: line
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 10
+Failed actors: 0
+Convergence time: 1979 microseconds
+=== n=10 topology=line algorithm=push-sum ===
+Nodes requested: 10
+Nodes actual: 10
+Topology: line
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 10
+Failed actors: 0
+Convergence time: 8799 microseconds
+Expected average: 5.500000000000
+Maximum ratio error among completed actors: 2.32572183734e-10
+=== n=10 topology=2D algorithm=gossip ===
+Nodes requested: 10
+Nodes actual: 16
+Topology: 2D
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 16
+Failed actors: 0
+Convergence time: 51 microseconds
+=== n=10 topology=2D algorithm=push-sum ===
+Nodes requested: 10
+Nodes actual: 16
+Topology: 2D
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 16
+Failed actors: 0
+Convergence time: 4396 microseconds
+Expected average: 8.500000000000
+Maximum ratio error among completed actors: 1.75447212314e-10
+=== n=10 topology=imp2D algorithm=gossip ===
+Nodes requested: 10
+Nodes actual: 16
+Topology: imp2D
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 16
+Failed actors: 0
+Convergence time: 73 microseconds
+=== n=10 topology=imp2D algorithm=push-sum ===
+Nodes requested: 10
+Nodes actual: 16
+Topology: imp2D
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 16
+Failed actors: 0
+Convergence time: 2942 microseconds
+Expected average: 8.500000000000
+Maximum ratio error among completed actors: 6.53166409847e-11
+=== n=25 topology=full algorithm=gossip ===
+Nodes requested: 25
+Nodes actual: 25
+Topology: full
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 25
+Failed actors: 0
+Convergence time: 153 microseconds
+=== n=25 topology=full algorithm=push-sum ===
+Nodes requested: 25
+Nodes actual: 25
+Topology: full
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 25
+Failed actors: 0
+Convergence time: 3123 microseconds
+Expected average: 13.000000000000
+Maximum ratio error among completed actors: 2.38742359215e-11
+=== n=25 topology=line algorithm=gossip ===
+Nodes requested: 25
+Nodes actual: 25
+Topology: line
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 25
+Failed actors: 0
+Convergence time: 17830 microseconds
+=== n=25 topology=line algorithm=push-sum ===
+Nodes requested: 25
+Nodes actual: 25
+Topology: line
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 25
+Failed actors: 0
+Convergence time: 105562 microseconds
+Expected average: 13.000000000000
+Maximum ratio error among completed actors: 5.35866462315e-10
+=== n=25 topology=2D algorithm=gossip ===
+Nodes requested: 25
+Nodes actual: 25
+Topology: 2D
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 25
+Failed actors: 0
+Convergence time: 1998 microseconds
+=== n=25 topology=2D algorithm=push-sum ===
+Nodes requested: 25
+Nodes actual: 25
+Topology: 2D
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 25
+Failed actors: 0
+Convergence time: 10286 microseconds
+Expected average: 13.000000000000
+Maximum ratio error among completed actors: 5.31965582695e-11
+=== n=25 topology=imp2D algorithm=gossip ===
+Nodes requested: 25
+Nodes actual: 25
+Topology: imp2D
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 25
+Failed actors: 0
+Convergence time: 95 microseconds
+=== n=25 topology=imp2D algorithm=push-sum ===
+Nodes requested: 25
+Nodes actual: 25
+Topology: imp2D
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 25
+Failed actors: 0
+Convergence time: 6941 microseconds
+Expected average: 13.000000000000
+Maximum ratio error among completed actors: 2.04032346574e-11
+=== n=50 topology=full algorithm=gossip ===
+Nodes requested: 50
+Nodes actual: 50
+Topology: full
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 50
+Failed actors: 0
+Convergence time: 375 microseconds
+=== n=50 topology=full algorithm=push-sum ===
+Nodes requested: 50
+Nodes actual: 50
+Topology: full
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 50
+Failed actors: 0
+Convergence time: 8461 microseconds
+Expected average: 25.500000000000
+Maximum ratio error among completed actors: 1.67545977092e-11
+=== n=50 topology=line algorithm=gossip ===
+Nodes requested: 50
+Nodes actual: 50
+Topology: line
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 50
+Failed actors: 0
+Convergence time: 31339 microseconds
+=== n=50 topology=line algorithm=push-sum ===
+Nodes requested: 50
+Nodes actual: 50
+Topology: line
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 50
+Failed actors: 0
+Convergence time: 1855813 microseconds
+Expected average: 25.500000000000
+Maximum ratio error among completed actors: 1.31565158767e-9
+=== n=50 topology=2D algorithm=gossip ===
+Nodes requested: 50
+Nodes actual: 64
+Topology: 2D
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 64
+Failed actors: 0
+Convergence time: 2250 microseconds
+=== n=50 topology=2D algorithm=push-sum ===
+Nodes requested: 50
+Nodes actual: 64
+Topology: 2D
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 64
+Failed actors: 0
+Convergence time: 74624 microseconds
+Expected average: 32.500000000000
+Maximum ratio error among completed actors: 2.27586838264e-10
+=== n=50 topology=imp2D algorithm=gossip ===
+Nodes requested: 50
+Nodes actual: 64
+Topology: imp2D
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 64
+Failed actors: 0
+Convergence time: 1814 microseconds
+=== n=50 topology=imp2D algorithm=push-sum ===
+Nodes requested: 50
+Nodes actual: 64
+Topology: imp2D
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 64
+Failed actors: 0
+Convergence time: 17050 microseconds
+Expected average: 32.500000000000
+Maximum ratio error among completed actors: 1.00108366041e-10
+=== n=100 topology=full algorithm=gossip ===
+Nodes requested: 100
+Nodes actual: 100
+Topology: full
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 100
+Failed actors: 0
+Convergence time: 1859 microseconds
+=== n=100 topology=full algorithm=push-sum ===
+Nodes requested: 100
+Nodes actual: 100
+Topology: full
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 100
+Failed actors: 0
+Convergence time: 21303 microseconds
+Expected average: 50.500000000000
+Maximum ratio error among completed actors: 3.69411168322e-11
+=== n=100 topology=line algorithm=gossip ===
+Nodes requested: 100
+Nodes actual: 100
+Topology: line
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 100
+Failed actors: 0
+Convergence time: 39533 microseconds
+=== n=100 topology=line algorithm=push-sum ===
+Nodes requested: 100
+Nodes actual: 100
+Topology: line
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 100
+Failed actors: 0
+Convergence time: 48990415 microseconds
+Expected average: 50.500000000000
+Maximum ratio error among completed actors: 2.37823627458e-9
+=== n=100 topology=2D algorithm=gossip ===
+Nodes requested: 100
+Nodes actual: 100
+Topology: 2D
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 100
+Failed actors: 0
+Convergence time: 3597 microseconds
+=== n=100 topology=2D algorithm=push-sum ===
+Nodes requested: 100
+Nodes actual: 100
+Topology: 2D
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 100
+Failed actors: 0
+Convergence time: 458328 microseconds
+Expected average: 50.500000000000
+Maximum ratio error among completed actors: 4.06195965752e-10
+=== n=100 topology=imp2D algorithm=gossip ===
+Nodes requested: 100
+Nodes actual: 100
+Topology: imp2D
+Algorithm: gossip
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors informed: 100
+Failed actors: 0
+Convergence time: 3763 microseconds
+=== n=100 topology=imp2D algorithm=push-sum ===
+Nodes requested: 100
+Nodes actual: 100
+Topology: imp2D
+Algorithm: push-sum
+Node failure probability: 0.0000
+Link failure probability: 0.0000
+Status: converged
+Actors locally stable: 100
+Failed actors: 0
+Convergence time: 43071 microseconds
+Expected average: 50.500000000000
+Maximum ratio error among completed actors: 6.03534999755e-11

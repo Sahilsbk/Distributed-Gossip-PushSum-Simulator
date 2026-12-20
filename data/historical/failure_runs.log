@@ -1,0 +1,432 @@
+=== mode=node topology=full algorithm=gossip p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 50 microseconds
+
+\=== mode=node topology=full algorithm=gossip p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 94 microseconds
+
+\=== mode=node topology=full algorithm=gossip p=0.05 trial=1 ===
+
+Status: converged
+
+Convergence time: 69 microseconds
+
+\=== mode=node topology=full algorithm=gossip p=0.05 trial=2 ===
+
+Status: converged
+
+Convergence time: 1771 microseconds
+
+\=== mode=node topology=full algorithm=gossip p=0.10 trial=1 ===
+
+Status: completed_with_failures
+
+Convergence time: 56 microseconds
+
+\=== mode=node topology=full algorithm=gossip p=0.10 trial=2 ===
+
+Status: timeout
+
+Convergence time: 3000714 microseconds
+
+\=== mode=node topology=full algorithm=push-sum p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 1289 microseconds
+
+\=== mode=node topology=full algorithm=push-sum p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 1701 microseconds
+
+\=== mode=node topology=full algorithm=push-sum p=0.05 trial=1 ===
+
+Status: completed_with_failures
+
+Convergence time: 1367 microseconds
+
+\=== mode=node topology=full algorithm=push-sum p=0.05 trial=2 ===
+
+Status: converged
+
+Convergence time: 1820 microseconds
+
+\=== mode=node topology=full algorithm=push-sum p=0.10 trial=1 ===
+
+Status: converged
+
+Convergence time: 1889 microseconds
+
+\=== mode=node topology=full algorithm=push-sum p=0.10 trial=2 ===
+
+Status: completed_with_failures
+
+Convergence time: 1682 microseconds
+
+\=== mode=node topology=line algorithm=gossip p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 5343 microseconds
+
+\=== mode=node topology=line algorithm=gossip p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 2053 microseconds
+
+\=== mode=node topology=line algorithm=gossip p=0.05 trial=1 ===
+
+Status: converged
+
+Convergence time: 3482 microseconds
+
+\=== mode=node topology=line algorithm=gossip p=0.05 trial=2 ===
+
+Status: timeout
+
+Convergence time: 3001159 microseconds
+
+\=== mode=node topology=line algorithm=gossip p=0.10 trial=1 ===
+
+Status: converged
+
+Convergence time: 11427 microseconds
+
+\=== mode=node topology=line algorithm=gossip p=0.10 trial=2 ===
+
+Status: timeout
+
+Convergence time: 3000474 microseconds
+
+\=== mode=node topology=line algorithm=push-sum p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 14745 microseconds
+
+\=== mode=node topology=line algorithm=push-sum p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 16696 microseconds
+
+\=== mode=node topology=line algorithm=push-sum p=0.05 trial=1 ===
+
+Status: converged
+
+Convergence time: 14339 microseconds
+
+\=== mode=node topology=line algorithm=push-sum p=0.05 trial=2 ===
+
+Status: timeout
+
+Convergence time: 2999314 microseconds
+
+\=== mode=node topology=line algorithm=push-sum p=0.10 trial=1 ===
+
+Status: converged
+
+Convergence time: 16321 microseconds
+
+\=== mode=node topology=line algorithm=push-sum p=0.10 trial=2 ===
+
+Status: completed_with_failures
+
+Convergence time: 11181 microseconds
+
+\=== mode=temporary topology=full algorithm=gossip p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 71 microseconds
+
+\=== mode=temporary topology=full algorithm=gossip p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 67 microseconds
+
+\=== mode=temporary topology=full algorithm=gossip p=0.05 trial=1 ===
+
+Status: converged
+
+Convergence time: 108 microseconds
+
+\=== mode=temporary topology=full algorithm=gossip p=0.05 trial=2 ===
+
+Status: converged
+
+Convergence time: 89 microseconds
+
+\=== mode=temporary topology=full algorithm=gossip p=0.10 trial=1 ===
+
+Status: converged
+
+Convergence time: 1518 microseconds
+
+\=== mode=temporary topology=full algorithm=gossip p=0.10 trial=2 ===
+
+Status: converged
+
+Convergence time: 3585 microseconds
+
+\=== mode=temporary topology=full algorithm=push-sum p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 1905 microseconds
+
+\=== mode=temporary topology=full algorithm=push-sum p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 1864 microseconds
+
+\=== mode=temporary topology=full algorithm=push-sum p=0.05 trial=1 ===
+
+Status: converged
+
+Convergence time: 1185412 microseconds
+
+\=== mode=temporary topology=full algorithm=push-sum p=0.05 trial=2 ===
+
+Status: converged
+
+Convergence time: 1318506 microseconds
+
+\=== mode=temporary topology=full algorithm=push-sum p=0.10 trial=1 ===
+
+Status: converged
+
+Convergence time: 2516046 microseconds
+
+\=== mode=temporary topology=full algorithm=push-sum p=0.10 trial=2 ===
+
+Status: converged
+
+Convergence time: 2518882 microseconds
+
+\=== mode=temporary topology=line algorithm=gossip p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 2014 microseconds
+
+\=== mode=temporary topology=line algorithm=gossip p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 1330 microseconds
+
+\=== mode=temporary topology=line algorithm=gossip p=0.05 trial=1 ===
+
+Status: timeout
+
+Convergence time: 3000452 microseconds
+
+\=== mode=temporary topology=line algorithm=gossip p=0.05 trial=2 ===
+
+Status: converged
+
+Convergence time: 99335 microseconds
+
+\=== mode=temporary topology=line algorithm=gossip p=0.10 trial=1 ===
+
+Status: converged
+
+Convergence time: 103359 microseconds
+
+\=== mode=temporary topology=line algorithm=gossip p=0.10 trial=2 ===
+
+Status: converged
+
+Convergence time: 9145 microseconds
+
+\=== mode=temporary topology=line algorithm=push-sum p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 14810 microseconds
+
+\=== mode=temporary topology=line algorithm=push-sum p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 15974 microseconds
+
+\=== mode=temporary topology=line algorithm=push-sum p=0.05 trial=1 ===
+
+Status: timeout
+
+Convergence time: 3000450 microseconds
+
+\=== mode=temporary topology=line algorithm=push-sum p=0.05 trial=2 ===
+
+Status: timeout
+
+Convergence time: 2999350 microseconds
+
+\=== mode=temporary topology=line algorithm=push-sum p=0.10 trial=1 ===
+
+Status: timeout
+
+Convergence time: 3000799 microseconds
+
+\=== mode=temporary topology=line algorithm=push-sum p=0.10 trial=2 ===
+
+Status: timeout
+
+Convergence time: 2999264 microseconds
+
+\=== mode=permanent topology=full algorithm=gossip p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 90 microseconds
+
+\=== mode=permanent topology=full algorithm=gossip p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 80 microseconds
+
+\=== mode=permanent topology=full algorithm=gossip p=0.05 trial=1 ===
+
+Status: converged
+
+Convergence time: 3255 microseconds
+
+\=== mode=permanent topology=full algorithm=gossip p=0.05 trial=2 ===
+
+Status: converged
+
+Convergence time: 5781 microseconds
+
+\=== mode=permanent topology=full algorithm=gossip p=0.10 trial=1 ===
+
+Status: converged
+
+Convergence time: 3345 microseconds
+
+\=== mode=permanent topology=full algorithm=gossip p=0.10 trial=2 ===
+
+Status: converged
+
+Convergence time: 1446 microseconds
+
+\=== mode=permanent topology=full algorithm=push-sum p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 1926 microseconds
+
+\=== mode=permanent topology=full algorithm=push-sum p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 1578 microseconds
+
+\=== mode=permanent topology=full algorithm=push-sum p=0.05 trial=1 ===
+
+Status: timeout
+
+Convergence time: 3000149 microseconds
+
+\=== mode=permanent topology=full algorithm=push-sum p=0.05 trial=2 ===
+
+Status: timeout
+
+Convergence time: 3000312 microseconds
+
+\=== mode=permanent topology=full algorithm=push-sum p=0.10 trial=1 ===
+
+Status: timeout
+
+Convergence time: 3000257 microseconds
+
+\=== mode=permanent topology=full algorithm=push-sum p=0.10 trial=2 ===
+
+Status: timeout
+
+Convergence time: 3000513 microseconds
+
+\=== mode=permanent topology=line algorithm=gossip p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 81 microseconds
+
+\=== mode=permanent topology=line algorithm=gossip p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 1891 microseconds
+
+\=== mode=permanent topology=line algorithm=gossip p=0.05 trial=1 ===
+
+Status: converged
+
+Convergence time: 1893 microseconds
+
+\=== mode=permanent topology=line algorithm=gossip p=0.05 trial=2 ===
+
+Status: converged
+
+Convergence time: 1922 microseconds
+
+\=== mode=permanent topology=line algorithm=gossip p=0.10 trial=1 ===
+
+Status: converged
+
+Convergence time: 2068 microseconds
+
+\=== mode=permanent topology=line algorithm=gossip p=0.10 trial=2 ===
+
+Status: converged
+
+Convergence time: 11478 microseconds
+
+\=== mode=permanent topology=line algorithm=push-sum p=0 trial=1 ===
+
+Status: converged
+
+Convergence time: 16185 microseconds
+
+\=== mode=permanent topology=line algorithm=push-sum p=0 trial=2 ===
+
+Status: converged
+
+Convergence time: 16551 microseconds
+
+\=== mode=permanent topology=line algorithm=push-sum p=0.05 trial=1 ===
+
+Status: timeout
+
+Convergence time: 3000257 microseconds
+
+\=== mode=permanent topology=line algorithm=push-sum p=0.05 trial=2 ===
+
+Status: timeout
+
+Convergence time: 3000354 microseconds
+
+\=== mode=permanent topology=line algorithm=push-sum p=0.10 trial=1 ===
+
+Status: timeout
+
+Convergence time: 3000782 microseconds
+
+\=== mode=permanent topology=line algorithm=push-sum p=0.10 trial=2 ===
+
+Status: timeout
+
+Convergence time: 3000953 microseconds
+

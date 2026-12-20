@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+MODULE=gossip_simulator
+if [ "${1:-}" = "--baseline" ]; then
+  MODULE=gossip_baseline
+  shift
+fi
+if [ ! -f "$ROOT/ebin/$MODULE.beam" ]; then
+  printf 'Build first with make\n' >&2
+  exit 1
+fi
+exec erl -noshell -pa "$ROOT/ebin" -eval "$MODULE:main(init:get_plain_arguments()), halt()." -extra "$@"
